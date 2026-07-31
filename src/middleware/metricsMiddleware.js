@@ -4,7 +4,7 @@
  * Tracks request metrics for observability
  */
 
-import MetricsCollector from '../metrics/metrices.js';
+import metricsCollector from '../metrics/metrics.js';
 import { v4 as uuidv4 } from 'uuid';
 
 /**
